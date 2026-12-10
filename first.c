@@ -1,27 +1,28 @@
 #include <unistd.h>
 
-void ft_print_alphabet(char c,char endCharacter)
+void ft_print_alphabet(char c, char end_character)
 {
 	
-	while (c <= endCharacter)
+	while (c <= end_character)
 	{
-		write(1,&c,1);
+		write(1, &c, 1);
 		c = c + 1;
 	}
-	write(1,"\n",1);
+	write(1, "\n", 1);
 }
 
 int main (void)
 {
-	char c, endCharacter; 
+	char c;
+	char end_character; 
 	c = 'a';
-	endCharacter = 'z';
+	end_character = 'z';
 
-	ft_print_alphabet(c,endCharacter);
+	ft_print_alphabet(c, end_character);
 
 	c = 'A';
-	endCharacter = 'Z';
-	ft_print_alphabet(c,endCharacter);
+	end_character = 'Z';
+	ft_print_alphabet(c, end_character);
 
-	return 0;
+	return (0);
 }
